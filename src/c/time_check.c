@@ -72,7 +72,7 @@ int select_time;
         snprintf(pm_minute_buf, sizeof(pm_minute_buf), ":0%d", glb_minutes_2);
       }
       else{
-        snprintf(pm_minute_buf, sizeof(am_minute_buf), ":%d", glb_minutes_2);
+        snprintf(pm_minute_buf, sizeof(pm_minute_buf), ":%d", glb_minutes_2);
       }
     text_layer_set_text(time_pm_minute_input, pm_minute_buf);
    }
