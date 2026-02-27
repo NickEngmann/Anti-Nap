@@ -21,25 +21,21 @@ void tick_handler_worker(struct tm *t, TimeUnits units){
   // Determine which bits are set, and hence which activity is active
     if(activities & HealthActivitySleep) {
       //This is the code to make the alarm go off. It has to fall into the following use circumstance
-      if(hours >= start_hour){
-        if(hours <= end_hour){
-          if((minutes >= start_minute) || (minutes >=end_minute)){
-            APP_LOG(APP_LOG_LEVEL_INFO, "The user is sleeping.");
-            persist_write_int(6, 4320);
-            worker_launch_app();
-          }
+      if(hours >= start_hour && hours <= end_hour) {
+        if(minutes >= start_minute && minutes <= end_minute) {
+          APP_LOG(APP_LOG_LEVEL_INFO, "The user is sleeping.");
+          persist_write_int(6, 4320);
+          worker_launch_app();
         }
       }       
     } 
     else if(activities & HealthActivityRestfulSleep){
       //This is the code to make the alarm go off. It has to fall into the following use circumstance
-      if(hours >= start_hour){
-        if(hours <= end_hour){
-          if((minutes >= start_minute) || (minutes >=end_minute)){
-            APP_LOG(APP_LOG_LEVEL_INFO, "The user is sleeping peacefully.");
-            persist_write_int(6, 4320);
-            worker_launch_app();
-          }
+      if(hours >= start_hour && hours <= end_hour) {
+        if(minutes >= start_minute && minutes <= end_minute) {
+          APP_LOG(APP_LOG_LEVEL_INFO, "The user is sleeping peacefully.");
+          persist_write_int(6, 4320);
+          worker_launch_app();
         }
       }       
     } 
