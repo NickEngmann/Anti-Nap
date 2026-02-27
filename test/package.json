@@ -1,0 +1,13 @@
+{
+  "name": "anti-nap-tests",
+  "version": "1.0.0",
+  "description": "Tests for Anti-Nap Pebble watchface app",
+  "main": "test_runner.js",
+  "scripts": {
+    "test": "node test_runner.js",
+    "clean": "echo 'No cleanup needed'"
+  },
+  "keywords": [],
+  "author": "Nick Engmann",
+  "license": "MIT"
+}
